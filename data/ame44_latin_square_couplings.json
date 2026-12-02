@@ -1,0 +1,104 @@
+{
+ "title": "Latin-square AME(4,4) state from a single Ising evolution (13 couplings)",
+ "units": "paper units: |psi(J)> = exp(-i (pi/4) sum_{i<j} J_ij Z_i Z_j) |+>^8; qubit 0 most significant; qubit k here is q_{k+1} of the paper",
+ "source": "scripts/ame44_classes/run_ame44_class_search.py (mode target, penalty towards (m2, m4) = (208, 256)), couplings reduced to [-1, 1] and rounded to multiples of 1/4; two couplings that leave the state AME with the same moments for every strength removed. Locally equivalent to the state |psi_4> of Hontarenko and Zyczkowski (2026) (verify/stored_data/verify_latin_square_equivalence.py).",
+ "states": [
+  {
+   "label": "AME(4,4) Latin square, 13 couplings",
+   "kind": "ising",
+   "n_parties": 4,
+   "local_dim": 4,
+   "n_qubits": 8,
+   "parties": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "couplings": [
+    [
+     0,
+     2,
+     -1.0
+    ],
+    [
+     0,
+     5,
+     -1.0
+    ],
+    [
+     0,
+     6,
+     1.0
+    ],
+    [
+     1,
+     5,
+     1.0
+    ],
+    [
+     1,
+     7,
+     -1.0
+    ],
+    [
+     2,
+     4,
+     -1.0
+    ],
+    [
+     2,
+     5,
+     0.25
+    ],
+    [
+     2,
+     6,
+     0.25
+    ],
+    [
+     3,
+     5,
+     -1.0
+    ],
+    [
+     3,
+     6,
+     1.0
+    ],
+    [
+     3,
+     7,
+     -1.0
+    ],
+    [
+     4,
+     7,
+     -1.0
+    ],
+    [
+     5,
+     6,
+     -0.25
+    ]
+   ],
+   "manuscript": "Fig. 4, Sec. III A and Table IV (row 'AME(4,4), Fig. 4')",
+   "properties": {
+    "m2": 208.0,
+    "m4": 256.0
+   }
+  }
+ ]
+}

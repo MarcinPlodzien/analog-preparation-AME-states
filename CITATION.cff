@@ -1,0 +1,38 @@
+# Citation File Format 1.2.0 (https://citation-file-format.github.io/).
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper given under preferred-citation."
+title: "Analog preparation of absolutely maximally entangled states: code and data"
+type: software
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-02"
+repository-code: "https://github.com/MarcinPlodzien/analog-preparation-AME-states"
+keywords:
+  - absolutely maximally entangled states
+  - analog quantum simulation
+  - Ising evolution
+  - multipartite entanglement
+authors: &authors
+  - family-names: "Płodzień"
+    given-names: "Marcin"
+    orcid: "https://orcid.org/0000-0002-0835-1644"
+    affiliation: "Instytut Fizyki Teoretycznej, Wydział Fizyki, Astronomii i Informatyki Stosowanej, Uniwersytet Jagielloński, Łojasiewicza 11, PL-30-348 Kraków, Poland"
+  - family-names: "Rajchel-Mieldzioć"
+    given-names: "Grzegorz"
+    orcid: "https://orcid.org/0000-0003-2652-9482"
+    affiliation: "BEIT, ul. Wadowicka 8a, 30-415 Kraków, Poland"
+  - family-names: "Życzkowski"
+    given-names: "Karol"
+    orcid: "https://orcid.org/0000-0002-0653-3639"
+    affiliation: "Instytut Fizyki Teoretycznej, Wydział Fizyki, Astronomii i Informatyki Stosowanej, Uniwersytet Jagielloński, Łojasiewicza 11, PL-30-348 Kraków, Poland; Center for Theoretical Physics, Polish Academy of Sciences, al. Lotników 32/46, 02-668 Warszawa, Poland"
+preferred-citation:
+  type: article
+  title: "Analog preparation of absolutely maximally entangled states"
+  authors: *authors
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.37787"
+  url: "https://arxiv.org/abs/2611.37787"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.37787"
+      description: "arXiv preprint"

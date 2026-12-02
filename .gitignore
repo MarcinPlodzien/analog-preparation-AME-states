@@ -1,0 +1,13 @@
+# regenerated figures, tables and data (scripts write here); the stored data live in data/
+outputs/
+# Python caches and environments
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# editors and operating systems
+.DS_Store
+*.swp
+*~

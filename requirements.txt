@@ -1,0 +1,14 @@
+# Tested with Python 3.13.5 on Linux, CPU only: python -m venv .venv && pip install -r requirements.txt
+numpy==2.4.6
+scipy==1.18.0
+jax[cpu]==0.12.1
+optax==0.2.9
+matplotlib==3.11.0
+pandas==3.0.3
+# used by pandas to render the tables of the notebooks
+jinja2==3.1.6
+# tests
+pytest==9.0.3
+# executing the notebooks and exporting them to HTML
+ipykernel==6.31.0
+nbconvert==7.17.1

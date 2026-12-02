@@ -1,0 +1,228 @@
+{
+ "title": "AME(4,4) family: nine-edge AME graph state plus the free coupling J_25 of the paper (pair (1,4) here, qubits from 0); Sec. III A",
+ "units": "paper units: |psi(J)> = exp(-i (pi/4) sum_{i<j} J_ij Z_i Z_j) |+>^N (the Ising evolution of the paper); qubit 0 most significant",
+ "graph_edges": [
+  [
+   1,
+   3
+  ],
+  [
+   2,
+   5
+  ],
+  [
+   4,
+   6
+  ],
+  [
+   0,
+   7
+  ],
+  [
+   0,
+   2
+  ],
+  [
+   3,
+   4
+  ],
+  [
+   1,
+   5
+  ],
+  [
+   2,
+   6
+  ],
+  [
+   3,
+   7
+  ]
+ ],
+ "bond": [
+  1,
+  4
+ ],
+ "bond_coupling": "J_14 = -4 theta / pi",
+ "source": "Sec. III A and Appendix D",
+ "states": [
+  {
+   "label": "AME(4,4) family, theta=pi/8",
+   "kind": "ising",
+   "n_parties": 4,
+   "local_dim": 4,
+   "n_qubits": 8,
+   "parties": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "couplings": [
+    [
+     0,
+     2,
+     1.0
+    ],
+    [
+     0,
+     7,
+     1.0
+    ],
+    [
+     1,
+     3,
+     1.0
+    ],
+    [
+     1,
+     4,
+     -0.5
+    ],
+    [
+     1,
+     5,
+     1.0
+    ],
+    [
+     2,
+     5,
+     1.0
+    ],
+    [
+     2,
+     6,
+     1.0
+    ],
+    [
+     3,
+     4,
+     1.0
+    ],
+    [
+     3,
+     7,
+     1.0
+    ],
+    [
+     4,
+     6,
+     1.0
+    ]
+   ],
+   "manuscript": "Fig. 3 (member J_25 = -1/2) and Table IV",
+   "theta": "pi/8",
+   "trI2_exact": "256 - 64 sin^2(4 theta) = 192",
+   "properties": {
+    "r": 7.57989305268032e-17,
+    "L_AME": -9.86864910777917e-18,
+    "M2": 0.4150374992788438,
+    "n_pauli_abs1": 128,
+    "stabilizer": false,
+    "trI2": 192.0,
+    "trI4": 256.0
+   }
+  },
+  {
+   "label": "AME(4,4) family, theta=pi/20",
+   "kind": "ising",
+   "n_parties": 4,
+   "local_dim": 4,
+   "n_qubits": 8,
+   "parties": [
+    [
+     0,
+     1
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     4,
+     5
+    ],
+    [
+     6,
+     7
+    ]
+   ],
+   "couplings": [
+    [
+     0,
+     2,
+     1.0
+    ],
+    [
+     0,
+     7,
+     1.0
+    ],
+    [
+     1,
+     3,
+     1.0
+    ],
+    [
+     1,
+     4,
+     -0.2
+    ],
+    [
+     1,
+     5,
+     1.0
+    ],
+    [
+     2,
+     5,
+     1.0
+    ],
+    [
+     2,
+     6,
+     1.0
+    ],
+    [
+     3,
+     4,
+     1.0
+    ],
+    [
+     3,
+     7,
+     1.0
+    ],
+    [
+     4,
+     6,
+     1.0
+    ]
+   ],
+   "manuscript": "member J_25 = -1/5 of the AME(4,4) family (not shown in the paper)",
+   "theta": "pi/20",
+   "trI2_exact": "216 + 8 sqrt(5) = 233.88854382",
+   "properties": {
+    "r": 7.694809078635407e-17,
+    "L_AME": 0.0,
+    "M2": 0.1303226119759171,
+    "n_pauli_abs1": 128,
+    "stabilizer": false,
+    "trI2": 233.8885438199984,
+    "trI4": 198.11145618000177
+   }
+  }
+ ]
+}

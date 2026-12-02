@@ -1,0 +1,173 @@
+{
+ "title": "AME(4,8) state with m_2 = 832 from a single Ising evolution (26 couplings, all multiples of 1/4)",
+ "units": "paper units: |psi(J)> = exp(-i (pi/4) sum_{i<j} J_ij Z_i Z_j) |+>^12; qubit 0 most significant",
+ "source": "scripts/run_truncate_to_ising.py: the 60 largest strings of the two-party Hamiltonian (data/ame48_two_qudit_hamiltonian.json) minimised with L-BFGS without the m_2 penalty, then only the two-body inter-party ZZ couplings minimised again, reduced modulo 2 and rounded to multiples of 1/4",
+ "states": [
+  {
+   "label": "AME(4,8) Ising evolution, m_2 = 832",
+   "kind": "ising",
+   "n_parties": 4,
+   "local_dim": 8,
+   "n_qubits": 12,
+   "parties": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "couplings": [
+    [
+     0,
+     6,
+     -1.0
+    ],
+    [
+     0,
+     8,
+     -1.0
+    ],
+    [
+     0,
+     9,
+     -1.0
+    ],
+    [
+     1,
+     3,
+     1.0
+    ],
+    [
+     1,
+     10,
+     -1.0
+    ],
+    [
+     1,
+     11,
+     -1.0
+    ],
+    [
+     2,
+     3,
+     -0.5
+    ],
+    [
+     2,
+     4,
+     1.0
+    ],
+    [
+     2,
+     9,
+     1.0
+    ],
+    [
+     2,
+     10,
+     -0.5
+    ],
+    [
+     2,
+     11,
+     -0.5
+    ],
+    [
+     3,
+     7,
+     1.0
+    ],
+    [
+     3,
+     8,
+     -0.5
+    ],
+    [
+     3,
+     10,
+     0.25
+    ],
+    [
+     3,
+     11,
+     -0.25
+    ],
+    [
+     4,
+     8,
+     1.0
+    ],
+    [
+     4,
+     9,
+     -1.0
+    ],
+    [
+     4,
+     11,
+     1.0
+    ],
+    [
+     5,
+     7,
+     -1.0
+    ],
+    [
+     5,
+     8,
+     -0.5
+    ],
+    [
+     5,
+     9,
+     -1.0
+    ],
+    [
+     5,
+     10,
+     -0.25
+    ],
+    [
+     5,
+     11,
+     0.25
+    ],
+    [
+     6,
+     11,
+     1.0
+    ],
+    [
+     7,
+     10,
+     1.0
+    ],
+    [
+     8,
+     10,
+     0.5
+    ]
+   ],
+   "manuscript": "Fig. 5, Sec. III B and Table IV",
+   "properties": {
+    "r": 2.959228660718854e-17,
+    "trI2": 832.0
+   }
+  }
+ ]
+}

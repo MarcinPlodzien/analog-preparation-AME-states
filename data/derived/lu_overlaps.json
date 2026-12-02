@@ -1,0 +1,149 @@
+{
+ "method": "alternating polar decomposition (Appendix A 2), verify/stored_data/verify_local_unitary_overlaps.py",
+ "results": [
+  {
+   "state": "AME(4,4) non-stabilizer, 15 couplings",
+   "reference": "Casas et al. (2026) circuit",
+   "F_LU": 0.9999999999999982,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "Casas et al. (2026) circuit",
+   "reference": "Casas et al. (2026) 2-unitary U[Lambda]",
+   "F_LU": 0.999999999999996,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(5,2) ring",
+   "reference": "five-qubit code |0_L>",
+   "F_LU": 0.9999999999999996,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(6,2) circulant",
+   "reference": "(|0>|0_L> + |1>|1_L>)/sqrt2",
+   "F_LU": 0.9999999999999989,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(4,4) graph of Casas et al. (2026)",
+   "reference": "CZ graph state of Casas et al. (2026)",
+   "F_LU": 1.0,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(4,4) ring",
+   "reference": "CZ graph state of Casas et al. (2026)",
+   "F_LU": 1.0,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(4,4) family, theta=0 (|G''>)",
+   "reference": "GF(4) minimal-support state",
+   "F_LU": 0.9999999999999996,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(4,3) density-density, start 1",
+   "reference": "(1/3) sum |i,j,i+j,i+2j>",
+   "F_LU": 0.9999999999999991,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(4,3) density-density, start 2",
+   "reference": "(1/3) sum |i,j,i+j,i+2j>",
+   "F_LU": 1.0,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(4,3) density-density, start 3",
+   "reference": "(1/3) sum |i,j,i+j,i+2j>",
+   "F_LU": 1.0000000000000009,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(4,3) density-density, start 4",
+   "reference": "(1/3) sum |i,j,i+j,i+2j>",
+   "F_LU": 1.0,
+   "restarts": 200,
+   "equivalence_expected": true,
+   "result": "PASS"
+  },
+  {
+   "state": "AME(5,3) density-density, start 2",
+   "reference": "five-qutrit ring graph state",
+   "F_LU": 0.3100704105129775,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(5,3) density-density, start 3",
+   "reference": "five-qutrit ring graph state",
+   "F_LU": 0.33333333333333404,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(5,3) density-density, start 5",
+   "reference": "five-qutrit ring graph state",
+   "F_LU": 0.6976032217305616,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(5,3) density-density, start 7",
+   "reference": "five-qutrit ring graph state",
+   "F_LU": 0.33296638312111354,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(5,3) density-density, start 8",
+   "reference": "five-qutrit ring graph state",
+   "F_LU": 0.6172040233934852,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(5,3) density-density, start 9",
+   "reference": "five-qutrit ring graph state",
+   "F_LU": 0.9226786012833816,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  },
+  {
+   "state": "AME(6,3) density-density, start 7",
+   "reference": "six-qutrit circulant graph (shifts 2, 3)",
+   "F_LU": 0.3333333333333344,
+   "restarts": 200,
+   "equivalence_expected": false,
+   "result": "info"
+  }
+ ]
+}

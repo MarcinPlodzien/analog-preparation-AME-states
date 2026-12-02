@@ -1,0 +1,455 @@
+{
+ "convention": "psi[x], x = sum_k x_k d^(n-1-k), party 0 most significant; parties as consecutive blocks (Ising states reordered by entry['parties']); normalised; global phase as prepared (no phase fixing)",
+ "states": [
+  {
+   "name": "ame_5_2_ring",
+   "file": "ame_5_2_ring.npz",
+   "label": "AME(5,2) ring",
+   "source": "ame_graph_states.json",
+   "n_parties": 5,
+   "local_dim": 2,
+   "r": 2.360244132317689e-16
+  },
+  {
+   "name": "ame_6_2_circulant",
+   "file": "ame_6_2_circulant.npz",
+   "label": "AME(6,2) circulant",
+   "source": "ame_graph_states.json",
+   "n_parties": 6,
+   "local_dim": 2,
+   "r": 5.3996476125534804e-17
+  },
+  {
+   "name": "ame_4_4_graph_of_casas_et_al_2026",
+   "file": "ame_4_4_graph_of_casas_et_al_2026.npz",
+   "label": "AME(4,4) graph of Casas et al. (2026)",
+   "source": "ame_graph_states.json",
+   "n_parties": 4,
+   "local_dim": 4,
+   "r": 3.061616997868382e-17
+  },
+  {
+   "name": "ame_4_4_ring",
+   "file": "ame_4_4_ring.npz",
+   "label": "AME(4,4) ring",
+   "source": "ame_graph_states.json",
+   "n_parties": 4,
+   "local_dim": 4,
+   "r": 3.061616997868382e-17
+  },
+  {
+   "name": "ame_4_8_graph",
+   "file": "ame_4_8_graph.npz",
+   "label": "AME(4,8) graph",
+   "source": "ame_graph_states.json",
+   "n_parties": 4,
+   "local_dim": 8,
+   "r": 2.1775717891710263e-17
+  },
+  {
+   "name": "ame_4_4_non_stabilizer_15_couplings",
+   "file": "ame_4_4_non_stabilizer_15_couplings.npz",
+   "label": "AME(4,4) non-stabilizer, 15 couplings",
+   "source": "ame44_nonstabilizer_couplings.json",
+   "n_parties": 4,
+   "local_dim": 4,
+   "r": 3.732136432802226e-17
+  },
+  {
+   "name": "ame_4_4_family_theta_pi8",
+   "file": "ame_4_4_family_theta_pi8.npz",
+   "label": "AME(4,4) family, theta=pi/8",
+   "source": "ame44_family.json",
+   "n_parties": 4,
+   "local_dim": 4,
+   "r": 7.57989305268032e-17
+  },
+  {
+   "name": "ame_4_4_family_theta_pi20",
+   "file": "ame_4_4_family_theta_pi20.npz",
+   "label": "AME(4,4) family, theta=pi/20",
+   "source": "ame44_family.json",
+   "n_parties": 4,
+   "local_dim": 4,
+   "r": 7.694809078635407e-17
+  },
+  {
+   "name": "ame_4_8_family_theta_pi8",
+   "file": "ame_4_8_family_theta_pi8.npz",
+   "label": "AME(4,8) family, theta=pi/8",
+   "source": "ame48_family.json",
+   "n_parties": 4,
+   "local_dim": 8,
+   "r": 1.2676895998393021e-16
+  },
+  {
+   "name": "ame_5_4_solution_0",
+   "file": "ame_5_4_solution_0.npz",
+   "label": "AME(5,4) solution 0",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 1.975015767775543e-09
+  },
+  {
+   "name": "ame_5_4_solution_1",
+   "file": "ame_5_4_solution_1.npz",
+   "label": "AME(5,4) solution 1",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 5.022568045384635e-08
+  },
+  {
+   "name": "ame_5_4_solution_2",
+   "file": "ame_5_4_solution_2.npz",
+   "label": "AME(5,4) solution 2",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 4.623581624612792e-10
+  },
+  {
+   "name": "ame_5_4_solution_3",
+   "file": "ame_5_4_solution_3.npz",
+   "label": "AME(5,4) solution 3",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 6.293684273366932e-09
+  },
+  {
+   "name": "ame_5_4_solution_4",
+   "file": "ame_5_4_solution_4.npz",
+   "label": "AME(5,4) solution 4",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 8.3826875277816e-16
+  },
+  {
+   "name": "ame_5_4_solution_5",
+   "file": "ame_5_4_solution_5.npz",
+   "label": "AME(5,4) solution 5",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 3.0483997601169655e-09
+  },
+  {
+   "name": "ame_5_4_solution_6",
+   "file": "ame_5_4_solution_6.npz",
+   "label": "AME(5,4) solution 6",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 6.063589336274033e-11
+  },
+  {
+   "name": "ame_5_4_solution_7",
+   "file": "ame_5_4_solution_7.npz",
+   "label": "AME(5,4) solution 7",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 3.056170260944403e-09
+  },
+  {
+   "name": "ame_5_4_solution_8",
+   "file": "ame_5_4_solution_8.npz",
+   "label": "AME(5,4) solution 8",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 3.5909178834259767e-16
+  },
+  {
+   "name": "ame_5_4_solution_9",
+   "file": "ame_5_4_solution_9.npz",
+   "label": "AME(5,4) solution 9",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 2.1422528938271397e-16
+  },
+  {
+   "name": "ame_5_4_solution_10",
+   "file": "ame_5_4_solution_10.npz",
+   "label": "AME(5,4) solution 10",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 8.079235880798466e-09
+  },
+  {
+   "name": "ame_5_4_solution_11",
+   "file": "ame_5_4_solution_11.npz",
+   "label": "AME(5,4) solution 11",
+   "source": "ame54_solutions.json",
+   "n_parties": 5,
+   "local_dim": 4,
+   "r": 3.9308344261988954e-16
+  },
+  {
+   "name": "ame_6_4_solution_0",
+   "file": "ame_6_4_solution_0.npz",
+   "label": "AME(6,4) solution 0",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 1.4722061510567755e-10
+  },
+  {
+   "name": "ame_6_4_solution_0_rounded",
+   "file": "ame_6_4_solution_0_rounded.npz",
+   "label": "AME(6,4) solution 0 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 9.067940469478874e-17
+  },
+  {
+   "name": "ame_6_4_solution_1",
+   "file": "ame_6_4_solution_1.npz",
+   "label": "AME(6,4) solution 1",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 1.5843902005227198e-09
+  },
+  {
+   "name": "ame_6_4_solution_1_rounded",
+   "file": "ame_6_4_solution_1_rounded.npz",
+   "label": "AME(6,4) solution 1 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 9.972232562646457e-17
+  },
+  {
+   "name": "ame_6_4_solution_2",
+   "file": "ame_6_4_solution_2.npz",
+   "label": "AME(6,4) solution 2",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 8.975324249083009e-10
+  },
+  {
+   "name": "ame_6_4_solution_2_rounded",
+   "file": "ame_6_4_solution_2_rounded.npz",
+   "label": "AME(6,4) solution 2 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 6.782556212898281e-17
+  },
+  {
+   "name": "ame_6_4_solution_3",
+   "file": "ame_6_4_solution_3.npz",
+   "label": "AME(6,4) solution 3",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 5.816375823697128e-10
+  },
+  {
+   "name": "ame_6_4_solution_3_rounded",
+   "file": "ame_6_4_solution_3_rounded.npz",
+   "label": "AME(6,4) solution 3 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 8.91237141628259e-17
+  },
+  {
+   "name": "ame_6_4_solution_4",
+   "file": "ame_6_4_solution_4.npz",
+   "label": "AME(6,4) solution 4",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 1.6151142478762844e-09
+  },
+  {
+   "name": "ame_6_4_solution_4_rounded",
+   "file": "ame_6_4_solution_4_rounded.npz",
+   "label": "AME(6,4) solution 4 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 5.724567794361363e-17
+  },
+  {
+   "name": "ame_6_4_solution_5",
+   "file": "ame_6_4_solution_5.npz",
+   "label": "AME(6,4) solution 5",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 1.6434828106848864e-09
+  },
+  {
+   "name": "ame_6_4_solution_5_rounded",
+   "file": "ame_6_4_solution_5_rounded.npz",
+   "label": "AME(6,4) solution 5 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 9.16651702750391e-17
+  },
+  {
+   "name": "ame_6_4_solution_6",
+   "file": "ame_6_4_solution_6.npz",
+   "label": "AME(6,4) solution 6",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 1.1434407699075132e-09
+  },
+  {
+   "name": "ame_6_4_solution_6_rounded",
+   "file": "ame_6_4_solution_6_rounded.npz",
+   "label": "AME(6,4) solution 6 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 6.48868020772138e-17
+  },
+  {
+   "name": "ame_6_4_solution_7",
+   "file": "ame_6_4_solution_7.npz",
+   "label": "AME(6,4) solution 7",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 2.2936207698865152e-11
+  },
+  {
+   "name": "ame_6_4_solution_7_rounded",
+   "file": "ame_6_4_solution_7_rounded.npz",
+   "label": "AME(6,4) solution 7 rounded",
+   "source": "ame64_solutions.json",
+   "n_parties": 6,
+   "local_dim": 4,
+   "r": 8.951525180963795e-17
+  },
+  {
+   "name": "ame_4_3_density_density_start_1",
+   "file": "ame_4_3_density_density_start_1.npz",
+   "label": "AME(4,3) density-density, start 1",
+   "source": "qutrits_density_density.json",
+   "n_parties": 4,
+   "local_dim": 3,
+   "r": 9.498574058230567e-16
+  },
+  {
+   "name": "ame_4_3_density_density_start_2",
+   "file": "ame_4_3_density_density_start_2.npz",
+   "label": "AME(4,3) density-density, start 2",
+   "source": "qutrits_density_density.json",
+   "n_parties": 4,
+   "local_dim": 3,
+   "r": 7.142909162605518e-16
+  },
+  {
+   "name": "ame_4_3_density_density_start_3",
+   "file": "ame_4_3_density_density_start_3.npz",
+   "label": "AME(4,3) density-density, start 3",
+   "source": "qutrits_density_density.json",
+   "n_parties": 4,
+   "local_dim": 3,
+   "r": 1.5812449908188975e-15
+  },
+  {
+   "name": "ame_4_3_density_density_start_4",
+   "file": "ame_4_3_density_density_start_4.npz",
+   "label": "AME(4,3) density-density, start 4",
+   "source": "qutrits_density_density.json",
+   "n_parties": 4,
+   "local_dim": 3,
+   "r": 1.4299001181497794e-15
+  },
+  {
+   "name": "ame_5_3_density_density_start_2",
+   "file": "ame_5_3_density_density_start_2.npz",
+   "label": "AME(5,3) density-density, start 2",
+   "source": "qutrits_density_density.json",
+   "n_parties": 5,
+   "local_dim": 3,
+   "r": 1.2735450804837394e-15
+  },
+  {
+   "name": "ame_5_3_density_density_start_3",
+   "file": "ame_5_3_density_density_start_3.npz",
+   "label": "AME(5,3) density-density, start 3",
+   "source": "qutrits_density_density.json",
+   "n_parties": 5,
+   "local_dim": 3,
+   "r": 1.7418128969515469e-15
+  },
+  {
+   "name": "ame_5_3_density_density_start_5",
+   "file": "ame_5_3_density_density_start_5.npz",
+   "label": "AME(5,3) density-density, start 5",
+   "source": "qutrits_density_density.json",
+   "n_parties": 5,
+   "local_dim": 3,
+   "r": 1.1875060739543988e-15
+  },
+  {
+   "name": "ame_5_3_density_density_start_7",
+   "file": "ame_5_3_density_density_start_7.npz",
+   "label": "AME(5,3) density-density, start 7",
+   "source": "qutrits_density_density.json",
+   "n_parties": 5,
+   "local_dim": 3,
+   "r": 1.084253939559421e-14
+  },
+  {
+   "name": "ame_5_3_density_density_start_8",
+   "file": "ame_5_3_density_density_start_8.npz",
+   "label": "AME(5,3) density-density, start 8",
+   "source": "qutrits_density_density.json",
+   "n_parties": 5,
+   "local_dim": 3,
+   "r": 1.3903296046290221e-15
+  },
+  {
+   "name": "ame_5_3_density_density_start_9",
+   "file": "ame_5_3_density_density_start_9.npz",
+   "label": "AME(5,3) density-density, start 9",
+   "source": "qutrits_density_density.json",
+   "n_parties": 5,
+   "local_dim": 3,
+   "r": 9.242747187690789e-16
+  },
+  {
+   "name": "ame_6_3_density_density_start_7",
+   "file": "ame_6_3_density_density_start_7.npz",
+   "label": "AME(6,3) density-density, start 7",
+   "source": "qutrits_density_density.json",
+   "n_parties": 6,
+   "local_dim": 3,
+   "r": 1.8274094077609366e-15
+  },
+  {
+   "name": "ame_4_8_ising_evolution_m2_832",
+   "file": "ame_4_8_ising_evolution_m2_832.npz",
+   "label": "AME(4,8) Ising evolution, m_2 = 832",
+   "source": "ame48_ising832.json",
+   "n_parties": 4,
+   "local_dim": 8,
+   "r": 2.959228660718854e-17
+  },
+  {
+   "name": "ame_4_8_two_party_hamiltonian",
+   "file": "ame_4_8_two_party_hamiltonian.npz",
+   "label": "AME(4,8) two-party Hamiltonian",
+   "source": "ame48_two_qudit_hamiltonian.json",
+   "n_parties": 4,
+   "local_dim": 8,
+   "r": 7.349272521901716e-12
+  }
+ ]
+}

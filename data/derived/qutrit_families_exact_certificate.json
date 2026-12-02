@@ -1,0 +1,786 @@
+{
+  "rank_certificate": [
+    {
+      "cut": [
+        0,
+        1
+      ],
+      "fixed_trace_sites": [
+        2,
+        3,
+        4
+      ],
+      "minors_mod_3": [
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "cut": [
+        0,
+        2
+      ],
+      "fixed_trace_sites": [
+        3,
+        4
+      ],
+      "minors_mod_3": [
+        1
+      ]
+    },
+    {
+      "cut": [
+        0,
+        3
+      ],
+      "fixed_trace_sites": [
+        2,
+        4
+      ],
+      "minors_mod_3": [
+        2
+      ]
+    },
+    {
+      "cut": [
+        0,
+        4
+      ],
+      "fixed_trace_sites": [
+        2,
+        3
+      ],
+      "minors_mod_3": [
+        1
+      ]
+    },
+    {
+      "cut": [
+        1,
+        2
+      ],
+      "fixed_trace_sites": [
+        3,
+        4
+      ],
+      "minors_mod_3": [
+        1
+      ]
+    },
+    {
+      "cut": [
+        1,
+        3
+      ],
+      "fixed_trace_sites": [
+        2,
+        4
+      ],
+      "minors_mod_3": [
+        2
+      ]
+    },
+    {
+      "cut": [
+        1,
+        4
+      ],
+      "fixed_trace_sites": [
+        2,
+        3
+      ],
+      "minors_mod_3": [
+        1
+      ]
+    },
+    {
+      "cut": [
+        2,
+        3
+      ],
+      "fixed_trace_sites": [
+        0,
+        1,
+        4
+      ],
+      "minors_mod_3": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "cut": [
+        2,
+        4
+      ],
+      "fixed_trace_sites": [
+        0,
+        1,
+        3
+      ],
+      "minors_mod_3": [
+        1,
+        2,
+        2
+      ]
+    },
+    {
+      "cut": [
+        3,
+        4
+      ],
+      "fixed_trace_sites": [
+        0,
+        1,
+        2
+      ],
+      "minors_mod_3": [
+        2,
+        1,
+        1
+      ]
+    }
+  ],
+  "all_parameter_marginals": [
+    {
+      "label": "AME(4,3) density-density, start 1",
+      "pass": true,
+      "free_edges": [
+        [
+          0,
+          2
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "offdiagonal_entries_checked": 108
+    },
+    {
+      "label": "AME(4,3) density-density, start 2",
+      "pass": true,
+      "free_edges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 108
+    },
+    {
+      "label": "AME(4,3) density-density, start 3",
+      "pass": true,
+      "free_edges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 108
+    },
+    {
+      "label": "AME(4,3) density-density, start 4",
+      "pass": true,
+      "free_edges": [
+        [
+          1,
+          2
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          2
+        ]
+      ],
+      "offdiagonal_entries_checked": 108
+    },
+    {
+      "label": "AME(5,3) density-density, start 2",
+      "pass": true,
+      "free_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 360
+    },
+    {
+      "label": "AME(5,3) density-density, start 3",
+      "pass": true,
+      "free_edges": [
+        [
+          2,
+          3
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          1
+        ],
+        [
+          2,
+          4,
+          1
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 360
+    },
+    {
+      "label": "AME(5,3) density-density, start 5",
+      "pass": true,
+      "free_edges": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          3,
+          4,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 360
+    },
+    {
+      "label": "AME(5,3) density-density, start 7",
+      "pass": true,
+      "free_edges": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          4
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          0
+        ],
+        [
+          1,
+          4,
+          2
+        ],
+        [
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          4,
+          0
+        ],
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      "offdiagonal_entries_checked": 360
+    },
+    {
+      "label": "AME(5,3) density-density, start 8",
+      "pass": true,
+      "free_edges": [
+        [
+          0,
+          1
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          2
+        ],
+        [
+          0,
+          4,
+          2
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          3,
+          4,
+          2
+        ]
+      ],
+      "offdiagonal_entries_checked": 360
+    },
+    {
+      "label": "AME(5,3) density-density, start 9",
+      "pass": true,
+      "free_edges": [
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ]
+      ],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          3,
+          1
+        ],
+        [
+          0,
+          4,
+          1
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          1
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          2,
+          4,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 360
+    },
+    {
+      "label": "AME(6,3) density-density, start 7",
+      "pass": true,
+      "free_edges": [],
+      "fixed_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          2,
+          1
+        ],
+        [
+          0,
+          3,
+          3
+        ],
+        [
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          5,
+          2
+        ],
+        [
+          1,
+          2,
+          1
+        ],
+        [
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          5,
+          0
+        ],
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          2,
+          4,
+          2
+        ],
+        [
+          2,
+          5,
+          2
+        ],
+        [
+          3,
+          4,
+          1
+        ],
+        [
+          3,
+          5,
+          2
+        ],
+        [
+          4,
+          5,
+          1
+        ]
+      ],
+      "offdiagonal_entries_checked": 3510
+    }
+  ],
+  "exact_endpoints": [
+    {
+      "alpha": "0",
+      "grouping": "(A)(C)|(B)(DE)",
+      "TrI2": "9",
+      "TrI4": "9"
+    },
+    {
+      "alpha": "1/2",
+      "grouping": "(A)(C)|(B)(DE)",
+      "TrI2": "9",
+      "TrI4": "715/243"
+    }
+  ],
+  "stored_five_qutrit_fourth_moments": [
+    {
+      "label": "AME(5,3) density-density, start 2",
+      "values": [
+        8.999999999999986,
+        3.207909397636731
+      ]
+    },
+    {
+      "label": "AME(5,3) density-density, start 3",
+      "values": [
+        3.0599615752084617,
+        8.999999999999986
+      ]
+    },
+    {
+      "label": "AME(5,3) density-density, start 5",
+      "values": [
+        3.1775301058256087,
+        8.999999999999986
+      ]
+    },
+    {
+      "label": "AME(5,3) density-density, start 7",
+      "values": [
+        8.999999999999986,
+        8.999999999999984
+      ]
+    },
+    {
+      "label": "AME(5,3) density-density, start 8",
+      "values": [
+        8.999999999999986,
+        2.945037484598055
+      ]
+    },
+    {
+      "label": "AME(5,3) density-density, start 9",
+      "values": [
+        5.505544645760947,
+        5.505544645760947
+      ]
+    }
+  ]
+}

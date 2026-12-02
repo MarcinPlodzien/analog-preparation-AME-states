@@ -1,0 +1,178 @@
+{
+ "title": "AME(4,8) family: 13-edge AME graph state plus the free coupling J_16 of the paper (pair (0,5) here, qubits from 0); Sec. III B",
+ "units": "paper units: |psi(J)> = exp(-i (pi/4) sum_{i<j} J_ij Z_i Z_j) |+>^N (the Ising evolution of the paper); qubit 0 most significant",
+ "graph_edges": [
+  [
+   0,
+   3
+  ],
+  [
+   0,
+   10
+  ],
+  [
+   1,
+   4
+  ],
+  [
+   1,
+   6
+  ],
+  [
+   1,
+   11
+  ],
+  [
+   2,
+   7
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   3,
+   6
+  ],
+  [
+   4,
+   8
+  ],
+  [
+   4,
+   10
+  ],
+  [
+   5,
+   7
+  ],
+  [
+   5,
+   11
+  ],
+  [
+   8,
+   9
+  ]
+ ],
+ "bond": [
+  0,
+  5
+ ],
+ "bond_coupling": "J_05 = -4 theta / pi",
+ "source": "Sec. III B and Appendix E",
+ "states": [
+  {
+   "label": "AME(4,8) family, theta=pi/8",
+   "kind": "ising",
+   "n_parties": 4,
+   "local_dim": 8,
+   "n_qubits": 12,
+   "parties": [
+    [
+     0,
+     1,
+     2
+    ],
+    [
+     3,
+     4,
+     5
+    ],
+    [
+     6,
+     7,
+     8
+    ],
+    [
+     9,
+     10,
+     11
+    ]
+   ],
+   "couplings": [
+    [
+     0,
+     3,
+     1.0
+    ],
+    [
+     0,
+     5,
+     -0.5
+    ],
+    [
+     0,
+     10,
+     1.0
+    ],
+    [
+     1,
+     4,
+     1.0
+    ],
+    [
+     1,
+     6,
+     1.0
+    ],
+    [
+     1,
+     11,
+     1.0
+    ],
+    [
+     2,
+     7,
+     1.0
+    ],
+    [
+     2,
+     9,
+     1.0
+    ],
+    [
+     3,
+     6,
+     1.0
+    ],
+    [
+     4,
+     8,
+     1.0
+    ],
+    [
+     4,
+     10,
+     1.0
+    ],
+    [
+     5,
+     7,
+     1.0
+    ],
+    [
+     5,
+     11,
+     1.0
+    ],
+    [
+     8,
+     9,
+     1.0
+    ]
+   ],
+   "manuscript": "Fig. 6 (member J_16 = -1/2) and Table IV",
+   "theta": "pi/8",
+   "trI2_exact": "4096 - 1024 sin^2(4 theta) = 3072",
+   "properties": {
+    "r": 1.2676895998393021e-16,
+    "L_AME": 1.057355261547768e-17,
+    "M2": 0.4150374992788438,
+    "n_pauli_abs1": 2048,
+    "stabilizer": false,
+    "trI2": 3072.0
+   }
+  }
+ ]
+}
